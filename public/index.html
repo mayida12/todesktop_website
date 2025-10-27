@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="flex justify-between items-center px-6 py-4 font-display font-semibold text-[1rem]">
+        <a href="#" class="flex items-center p-[6]">
+            <img src="/assets/asset 0.png" alt="logo" class="max-h-12 max-w-12 object-cover">
+            <div class="ml-2 leading-7">ToDesktop</div>
+        </a>
+
+        <div id="nav_menu" class="hidden lg:flex items-center gap-12 text-gray-800">
+            <a href="#" class="hover:text-primary">Pricing</a>
+            <a href="#" class="hover:text-primary">Docs</a>
+            <a href="#" class="hover:text-primary">Changelog</a>
+            <a href="#" class="hover:text-primary">Blog</a>
+            <a href="#" class="hover:text-primary">Login</a>
+        </div>
+
+        <button class="hidden lg:flex items-center px-4 py-1.5 border border-gray-300 rounded-lg text-[1rem]">
+            <img src="/assets/asset 1.svg" class="mr-3">
+            <div>Electron Developer</div>
+            <i class="fa-solid fa-arrow-right text-gray-400 ml-2"></i>
+        </button>
+
+        <button class="lg:hidden" onclick="handleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div id="nav-dialog" class="hidden fixed z-10 lg:hidden bg-white inset-0 flex-col flex p-4 font-display font-semibold text-[1.125rem] h-9">
+            <div id="nav-bar" class="flex justify-between items-center  bg-white ">
+                <a href="#" class="flex items-center p-1.5">
+                    <img src="/assets/asset 0.png" alt="logo" class="max-h-12 max-w-12 object-cover ">
+                    <div class="ml-2 leading-7">ToDesktop</div>
+                </a>
+                <button class="-m-2.5 text-gray-500 lg:hidden" onclick="handleMenu()">
+                    <i class="fa-solid fa-xmark w-6 h-6"></i>
+                </button>
+            </div>
+
+            <div id="nav_menu" class="flex flex-col text-gray-800 py-6 leading-7 text-[1rem]">
+                <a href="#" class="px-3 hover:bg-gray-50 rounded-lg">Pricing</a>
+                <a href="#" class="py-2 px-3 mt-2 hover:bg-gray-50 rounded-lg">Docs</a>
+                <a href="#" class="py-2 px-3 mt-2 hover:bg-gray-50 rounded-lg">Changelog</a>
+                <a href="#" class="py-2 px-3 mt-2 hover:bg-gray-50 rounded-lg">Blog</a>
+                <a href="#" class="py-2 px-3 mt-2 hover:bg-gray-50 rounded-lg">Login</a>
+            </div>
+
+            <button class="flex items-center px-3 py-8.5 border-t border-gray-100 text-[1rem]">
+                <img src="/assets/asset 1.svg" class="mr-3">
+                <div>Electron Developer</div>
+            </button>
+        </div>
+    </header>
+    
+
+
+
+</body>
+<script src="script.js"></script>
+</html>
