@@ -1,9 +1,24 @@
-@import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
 
 @theme {
   --font-display: "Poppins", sans-serif;
   --font-body: "Inter", sans-serif;
-
   --color-primary: #3238F2;
+}
+
+.font-display { font-family: var(--font-display); }
+.font-body { font-family: var(--font-body); }
+
+@layer {
+  h1, h2, h3, header {
+    font-family: var(--font-display);
+  }
+
+  p {
+    font-family: var(--font-body);
+  }
+   html,body {
+        overflow-x: hidden;
+  }
 }
