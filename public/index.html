@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coffee Shop</title>
+    <title>ToDesktop</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
@@ -27,7 +27,8 @@
         </div>
 
         <div id="button" class="hidden lg:flex flex-1 justify-end ">
-            <button class="flex items-center px-4 py-1.5 border border-gray-300 rounded-lg text-[1rem]">
+            <button
+                class="flex items-center px-4 py-1.5 border border-gray-300 rounded-lg text-[1rem] cursor-pointer hover:border-gray-600">
                 <img src="/assets/asset 1.svg" class="mr-3">
                 <div>Electron Developer</div>
                 <i class="fa-solid fa-arrow-right text-gray-400 ml-2"></i>
@@ -426,191 +427,454 @@
             </div>
         </div>
 
-        <div id="steps_section" class="relative px-6 py-12 max-w-340 mx-auto lg:px-8 lg:py-20">
-            <div id="heading_step">
-                <h2 class="mb-14 text-5xl font-semibold">How it works</h2>
+        <div id="steps_section" class="flex flex-col gap-12 container mt-20">
+            <h2 class="mb-4 text-5xl font-semibold">How it works</h2>
+            <div id="step-1"
+                class="flex flex-col gap-20 border border-gray-300 rounded-2xl bg-linear-to-br from-gray-100 to-gray-50 pb-10 p-8 px-6 h-full items-center lg:flex-row lg:gap-24 lg:p-14 lg:px-12 lg:pb-20">
+                <div id="steps-text" class="h-full w-full lg:w-1/2">
+                    <div
+                        class="flex px-3 py-1 mb-10 bg-yellow-100 w-fit items-center justify-center rounded-lg border border-yellow-200 text-yellow-900 font-semibold font-display text-md">
+                        Step 1</div>
+                    <h3 class="mb-6 font-semibold text-4xl">Bootstrap straight from your web app</h3>
+                    <p class="text-lg text-gray-800 font-body">Copy and paste your web app url into ToDesktop.
+                        Customise your app design, app icon and window frame UI with no code.</p>
+                    <ul class="mt-12 mb-4 grid grid-cols-2 gap-2">
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Multiple windows
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Customisable menus
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Menubar/tray menus
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Launch on startup
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Offline support
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Tabs (Mac only)
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+                <img src="/assets/asset 57.svg" alt="" class="lg:w-1/2">
             </div>
-            <div id="steps_container" class="flex flex-col gap-12">
-                <div id="step-1"
-                    class="flex flex-col gap-20 border border-gray-300 rounded-2xl bg-linear-to-br from-gray-100 to-gray-50 pb-10 p-8 px-6 h-full items-center lg:flex-row lg:gap-24 lg:p-14 lg:px-12 lg:pb-20">
-                    <div id="steps-text" class="h-full w-full lg:w-1/2">
-                        <div
-                            class="flex px-3 py-1 mb-10 bg-yellow-100 w-fit items-center justify-center rounded-lg border border-yellow-200 text-yellow-900 font-semibold font-display text-md">
-                            Step 1</div>
-                        <h3 class="mb-6 font-semibold text-4xl">Bootstrap straight from your web app</h3>
-                        <p class="text-lg text-gray-800 font-body">Copy and paste your web app url into ToDesktop.
-                            Customise your app design, app icon and window frame UI with no code.</p>
-                        <ul class="mt-12 mb-4 grid grid-cols-2 gap-2">
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Multiple windows
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Customisable menus
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Menubar/tray menus
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Launch on startup
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Offline support
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Tabs (Mac only)
-                                </a>
-                            </li>
+            <div id="step-2"
+                class="flex flex-col gap-20 border border-gray-300 rounded-2xl bg-linear-to-br from-gray-100 to-gray-50 pb-10 p-8 px-6 h-full items-center lg:flex-row lg:gap-24 lg:p-14 lg:px-12 lg:pb-20">
+                <div id="steps-text" class="h-full w-full lg:w-1/2">
+                    <div
+                        class="flex px-3 py-1 mb-10 bg-yellow-100 w-fit items-center justify-center rounded-lg border border-yellow-200 text-yellow-900 font-semibold font-display text-md">
+                        Step 2</div>
+                    <h3 class="mb-6 font-semibold text-4xl">Add desktop code to customise your web app</h3>
+                    <p class="text-lg text-gray-800 font-body">No need to create a new repository, just add code
+                        from our desktop APIs to your codebase and get access to system level functionality.</p>
+                    <ul class="mt-12 mb-4 grid grid-cols-2 gap-2">
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Native notifications
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Global keyboard shortcuts
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Application menu
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Context menu
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Dock/Icon
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                Isolated browser views
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                File system access
+                            </a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
+                                …plus more APIs in our docs
+                            </a>
+                        </li>
 
-                        </ul>
-                    </div>
-                    <img src="/assets/asset 57.svg" alt="" class="lg:w-1/2">
+                    </ul>
                 </div>
-                <div id="step-2"
-                    class="flex flex-col gap-20 border border-gray-300 rounded-2xl bg-linear-to-br from-gray-100 to-gray-50 pb-10 p-8 px-6 h-full items-center lg:flex-row lg:gap-24 lg:p-14 lg:px-12 lg:pb-20">
-                    <div id="steps-text" class="h-full w-full lg:w-1/2">
-                        <div
-                            class="flex px-3 py-1 mb-10 bg-yellow-100 w-fit items-center justify-center rounded-lg border border-yellow-200 text-yellow-900 font-semibold font-display text-md">
-                            Step 2</div>
-                        <h3 class="mb-6 font-semibold text-4xl">Add desktop code to customise your web app</h3>
-                        <p class="text-lg text-gray-800 font-body">No need to create a new repository, just add code
-                            from our desktop APIs to your codebase and get access to system level functionality.</p>
-                        <ul class="mt-12 mb-4 grid grid-cols-2 gap-2">
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Native notifications
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Global keyboard shortcuts
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Application menu
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Context menu
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Dock/Icon
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    Isolated browser views
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    File system access
-                                </a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">
-                                    …plus more APIs in our docs
-                                </a>
-                            </li>
-
-                        </ul>
-                    </div>
-                    <img src="/assets/asset 57.svg" alt="" class="lg:w-1/2">
+                <img src="/assets/asset 57.svg" alt="" class="lg:w-1/2">
+            </div>
+            <div id="step-3"
+                class="flex flex-col gap-20 border border-gray-300 rounded-2xl bg-linear-to-br from-gray-100 to-gray-50 pb-10 p-8 px-6 h-full items-center lg:flex-row lg:gap-24 lg:p-14 lg:px-12 lg:pb-20">
+                <div id="steps-text" class="h-full w-full lg:w-1/2">
+                    <div
+                        class="flex px-3 py-1 mb-10 bg-yellow-100 w-fit items-center justify-center rounded-lg border border-yellow-200 text-yellow-900 font-semibold font-display text-md">
+                        Step 3</div>
+                    <h3 class="mb-6 font-semibold text-4xl">Publish</h3>
+                    <p class="text-lg text-gray-800 font-body">One-click will publish your desktop app to your
+                        customers and give you a download link to put on your website.</p>
+                    <ul class="mt-12 mb-4 grid grid-cols-2 gap-2">
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Super-fast
+                                global CDN</a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Download
+                                links on your domain</a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Magic
+                                universal links</a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Download
+                                analytics</a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Manage
+                                version numbers</a>
+                        </li>
+                        <li class="flex gap-4">
+                            <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
+                            <a href="#"
+                                class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Native
+                                installers for all platforms</a>
+                        </li>
+                    </ul>
                 </div>
-                <div id="step-3"
-                    class="flex flex-col gap-20 border border-gray-300 rounded-2xl bg-linear-to-br from-gray-100 to-gray-50 pb-10 p-8 px-6 h-full items-center lg:flex-row lg:gap-24 lg:p-14 lg:px-12 lg:pb-20">
-                    <div id="steps-text" class="h-full w-full lg:w-1/2">
-                        <div
-                            class="flex px-3 py-1 mb-10 bg-yellow-100 w-fit items-center justify-center rounded-lg border border-yellow-200 text-yellow-900 font-semibold font-display text-md">
-                            Step 3</div>
-                        <h3 class="mb-6 font-semibold text-4xl">Publish</h3>
-                        <p class="text-lg text-gray-800 font-body">One-click will publish your desktop app to your
-                            customers and give you a download link to put on your website.</p>
-                        <ul class="mt-12 mb-4 grid grid-cols-2 gap-2">
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Super-fast
-                                    global CDN</a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Download
-                                    links on your domain</a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Magic
-                                    universal links</a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Download
-                                    analytics</a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Manage
-                                    version numbers</a>
-                            </li>
-                            <li class="flex gap-4">
-                                <i class="fa-solid fa-check text-gray-500 text-sm mt-2"></i>
-                                <a href="#"
-                                    class="text-gray-800 underline decoration-gray-400 text-lg hover:decoration-gray-600">Native
-                                    installers for all platforms</a>
-                            </li>
-                        </ul>
-                    </div>
-                    <img src="/assets/asset 57.svg" alt="" class="lg:w-1/2">
-                </div>
+                <img src="/assets/asset 57.svg" alt="" class="lg:w-1/2">
             </div>
         </div>
+
+        <div id="bento-grid-container" class="container">
+            <div id="heading-grid" class="text-5xl font-semibold leading-tight font-display mb-12">
+                <h2>ToDesktop handles <br />the details</h2>
+            </div>
+            <div id="grid-container" class="flex flex-col gap-6 lg:grid grid-cols-3" style="grid-auto-rows: 96px;">
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group row-start-1 row-end-3"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col items-center gap-4 justify-center p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50">
+                        <div class="text-2xl font-display font-semibold">Native Notifications</div>
+                        <img src="/assets/asset 34.png" alt="">
+                    </div>
+                </div>
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group row-start-1 row-end-3 row-end-4"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col items-center gap-4 justify-center p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50">
+                        <div class="text-2xl font-display font-semibold">Auto Updates</div>
+                        <p class="text-center font-body text-lg">We’ll ensure the underlying browser is up to date and
+                            deliver performance improvements, security patches, & additional features.</p>
+                        <img src="/assets/asset 35.png" alt="">
+                    </div>
+                </div>
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group row-start-1 row-end-3"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col items-center gap-4 justify-center p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50">
+                        <div class="text-2xl font-display font-semibold">Plugins</div>
+                        <img src="/assets/asset 36.png" alt="">
+                    </div>
+                </div>
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group row-start-3 row-end-6"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col items-center gap-4 justify-center p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50">
+                        <div class="text-2xl font-display font-semibold">Access to Native APIs</div>
+                        <p class="text-center font-body text-lg">ToDesktop ensures the underlying browser, performance
+                            improvements, security patches and additional features are always up to date.</p>
+                        <img src="/assets/asset 37.png" alt="">
+                    </div>
+                </div>
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group row-start-3 row-start-4 row-end-6"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col items-center gap-4 justify-center p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50">
+                        <div class="text-2xl font-display font-semibold">Customizable look and feel</div>
+                        <img src="/assets/asset 38.png" alt="">
+                    </div>
+                </div>
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group row-start-3 row-end-6"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col items-center gap-4 justify-center p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50">
+                        <div class="text-2xl font-display font-semibold">Native Installers</div>
+                        <p class="text-center font-body text-lg">We even provide a magic link which will detect your
+                            users operating system & download the most up to date version of your app.</p>
+                        <img src="/assets/asset 40.png" alt="">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="features-line" class="container">
+            <div id="slider-container"
+                class=" border border-gray-300 rounded-xl py-8 flex overflow-hidden justify-center">
+                <div id="line4" class="flex justify-center" style="transform: translateX(-20.3202%);">
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Code Signing</h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Offline Support
+                    </h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Download Analytics
+                    </h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Global Hotkeys</h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Custom Menus</h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Multi-window
+                        support</h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Trays</h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Deep Linking</h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Launch at Startup
+                    </h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                    <h2 class="mx-2 font-display text-2xl font-semibold leading-7 whitespace-nowrap">Screen Recording
+                    </h2>
+                    <div class="mx-2 text-gray-300 font-display text-2xl font-semibold leading-7 whitespace-nowrap">•
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="customer-stories" class="flex flex-col gap-12 container">
+            <h2 class="mb-2 text-5xl font-semibold leading-tight">Customer stories</h2>
+            <div id="stories-container" class="flex flex-col gap-4 lg:flex-row">
+
+
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group lg:w-1/3"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col justify-between gap-6  p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50 lg:gap-12">
+                        <div class="flex flex-col gap-6 lg:gap-10">
+                            <div class="flex gap-3 lg:gap-4 lg:flex-col">
+                                <div
+                                    class="h-8 w-8 bg-indigo-200 rounded-full flex justify-center items-center lg:h-12 lg:w-12">
+                                    <i class="fa-solid fa-code text-gray-500 text-center lg:text-xl"></i>
+                                </div>
+                                <div class="text-2xl font-display font-semibold">Native APIs</div>
+                            </div>
+
+                            <p class="font-body text-lg">
+                                <span class="-m-5 mb-0.5 mr-0.5 text-2xl leading-5 text-gray-300">“</span>
+                                What sets ToDesktop apart is its seamless integration with
+                                native
+                                APIs using our existing web codebase. By tapping into APIs like Tray and Notifications,
+                                we've crafted an exceptionally polished desktop user experience.
+                                <span class="text-2xl leading-5 text-gray-300">”</span>
+                            </p>
+                        </div>
+                        <div class="flex gap-17 items-center">
+                            <div class="flex items-center">
+                                <div
+                                    class="relative -mr-3 flex h-[48px] w-[48px] items-center justify-start overflow-hidden rounded-full">
+                                    <div class="absolute mx-auto h-fit w-fit">
+                                        <img src="/assets/asset 41.png" alt="" class="h-[60px] object-cover"
+                                            style="object-fit: cover; max-width: 60px; max-height: 60px; aspect-ratio: 1 / 1; width: 100%;">
+                                    </div>
+
+                                </div>
+                                <div class="rounded-full absolute translate-x-9 border-[0.5px] border-white">
+                                    <img src="/assets/asset 42.jpeg" alt="" class="rounded-full object-cover">
+                                </div>
+                            </div>
+                            <div>
+                                <div class="font-semibold font-display">Rick Pastoor</div>
+                                <div class="text-gray-500 underline decoration-gray-200 font-display">Rise</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group lg:w-1/3"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col justify-between gap-6 p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50 lg:gap-12">
+                        <div class="flex flex-col gap-6 lg:gap-10">
+                            <div class="flex gap-3 lg:gap-4 lg:flex-col">
+                                <div
+                                    class="h-8 w-8 bg-rose-200 rounded-full flex justify-center items-center lg:h-12 lg:w-12">
+                                    <i class="fa-solid fa-wand-magic-sparkles text-gray-500 text-center lg:text-xl"></i>
+                                </div>
+                                <div class="text-2xl font-display font-semibold">Cleaner, less cluttered UI</div>
+                            </div>
+
+                            <p class="font-body text-lg">
+                                <span class="-m-5 mb-0.5 mr-0.5 text-2xl leading-5 text-gray-300">“</span>
+                                Having a desktop app gives us the freedom to design the experience we want, including better keyboard shortcuts and a cleaner UI. It was a no-brainer for us to use ToDesktop.
+                                <span class="text-2xl leading-5 text-gray-300">”</span>
+                            </p>
+                        </div>
+                        <div class="flex gap-17 items-center">
+                            <div class="flex items-center">
+                                <div
+                                    class="relative -mr-3 flex h-[48px] w-[48px] items-center justify-start overflow-hidden rounded-full">
+                                    <div class="absolute mx-auto h-fit w-fit">
+                                        <img src="/assets/asset 43.png" alt="" class="h-[60px] object-cover"
+                                            style="object-fit: cover; max-width: 60px; max-height: 60px; aspect-ratio: 1 / 1; width: 100%;">
+                                    </div>
+
+                                </div>
+                                <div class="rounded-full absolute translate-x-9 border-[0.5px] border-white">
+                                    <img src="/assets/asset 44.jpeg" alt="" class="rounded-full object-cover">
+                                </div>
+                            </div>
+                            <div>
+                                <div class="font-semibold font-display">Max Musing</div>
+                                <div class="text-gray-500 underline decoration-gray-200 font-display">Basedash</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class=" bg-zinc-200 rounded-2xl transition-transform hover:bg-linear-to-br from-pink-200 via-purple-200 to-yellow-200 group lg:w-1/3"
+                    style="padding:1px;">
+                    <div class="h-full bg-linear-to-br from-gray-50 to-gray-100 rounded-2xl flex flex-col justify-between gap-6  p-8
+                    group-hover:from-pink-100 group-hover:via-purple-50 group-hover:to-yellow-50 lg:gap-12">
+                        <div class="flex flex-col gap-6 lg:gap-10">
+                            <div class="flex gap-3 lg:gap-4 lg:flex-col">
+                                <div
+                                    class="h-8 w-8 bg-yellow-100 rounded-full flex justify-center items-center lg:h-12 lg:w-12">
+                                    <i class="fa-solid fa-infinity text-yellow-950 text-center lg:text-xl"></i>
+                                </div>
+                                <div class="text-2xl font-display font-semibold">Code optional</div>
+                            </div>
+
+                            <p class="font-body text-lg">
+                                <span class="-m-5 mb-0.5 mr-0.5 text-2xl leading-5 text-gray-300">“</span>
+                                It was unbelievably simple for us to get a desktop app up and running, and we didn’t have to write a single line of code. Once we had this MVP, we were able to extend the app’s functionality with custom behavior using ToDesktop’s libraries.
+                                <span class="text-2xl leading-5 text-gray-300">”</span>
+                            </p>
+                        </div>
+                        <div class="flex gap-17 items-center">
+                            <div class="flex items-center">
+                                <div
+                                    class="relative -mr-3 flex h-[48px] w-[48px] items-center justify-start overflow-hidden rounded-full">
+                                    <div class="absolute mx-auto h-fit w-fit">
+                                        <img src="/assets/asset 45.png" alt="" class="h-[60px] object-cover"
+                                            style="object-fit: cover; max-width: 60px; max-height: 60px; aspect-ratio: 1 / 1; width: 100%;">
+                                    </div>
+
+                                </div>
+                                <div class="rounded-full absolute translate-x-9 border-[0.5px] border-white">
+                                    <img src="/assets/asset 46.jpeg" alt="" class="rounded-full object-cover">
+                                </div>
+                            </div>
+                            <div>
+                                <div class="font-semibold font-display">Pouya Rad</div>
+                                <div class="text-gray-500 underline decoration-gray-200 font-display">LifeAt</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+
+        <div id="desktopbuilder_container" class="container">
+                <div class="py-12 px-6 overflow-hidden rounded-3xl bg-gray-900 lg:grid lg:grid-cols-2 lg:gap-4">
+                    <h6 class="font-display font-semibold text-gray-300 uppercase">Ready to start building?</h6>
+                    <h2 class="font-display text-5xl font-semibold text-white tracking-tight ">Create your desktop app for free<sup class="ml-1 font-display text-2xl font-semibold text-white ">*</sup></h2>
+                    <p class="font-body text-gray-300 mt-6 text-lg leading-6">ToDesktop Builder will take you step-by-step through the process of creating your first
+          desktop app in just a few minutes.</p>
+                     <button class="px-8 py-3 text-[18px] font-semibold leading-7 bg-primary text-white rounded-lg font-display cursor-pointer mt-12 hover:opacity-80">
+
+                     Download ToDesktop Builder</button>
+                    
+                    
+                </div>
+            </div>
+
+        </div>
+
 
 
 
